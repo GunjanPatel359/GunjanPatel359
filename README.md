@@ -17,27 +17,27 @@
 
 <br/>
 
-**`0x01`** &nbsp; **[burrow-G](https://github.com/GunjanPatel359/burrow-G)** &nbsp; [![burrow-g](https://img.shields.io/npm/v/burrow-g?style=flat&color=7C3AED&labelColor=0D0A14&label=npm%20i%20burrow-g)](https://www.npmjs.com/package/burrow-g)
+**[burrow-G](https://github.com/GunjanPatel359/burrow-G)**
 
 Every AI coding session you've ever started, in one list. Claude Code, Codex, OpenCode, Copilot CLI, Qoder, Freebuff. Hit enter and you're back inside it, in the right folder — or hand it to a different agent mid-thought.
 
-<img src="assets/tags-burrow.svg" width="210" height="30" alt="go · bubble tea · sqlite" />
+<a href="https://www.npmjs.com/package/burrow-g"><img src="assets/install-burrow.svg" width="121" height="30" alt="npm i burrow-g" /></a> &nbsp;<img src="assets/tags-burrow.svg" width="210" height="30" alt="go · bubble tea · sqlite" />
 
 <br/>
 
-**`0x02`** &nbsp; **[dsh-tool-index](https://github.com/GunjanPatel359/dsh-tool-index)** &nbsp; [![dsh-tool-index](https://img.shields.io/npm/v/dsh-tool-index?style=flat&color=7C3AED&labelColor=0D0A14&label=npm%20i%20dsh-tool-index)](https://www.npmjs.com/package/dsh-tool-index)
+**[dsh-tool-index](https://github.com/GunjanPatel359/dsh-tool-index)**
 
 MCP tools cost you tokens before you call a single one — every schema sits in the prompt all day. This sends a tiny index instead, and fetches the real schema only when the model actually reaches for it.
 
-<img src="assets/tags-dsh.svg" width="203" height="30" alt="mcp · node · benchmarks" />
+<a href="https://www.npmjs.com/package/dsh-tool-index"><img src="assets/install-dsh.svg" width="162" height="30" alt="npm i dsh-tool-index" /></a> &nbsp;<img src="assets/tags-dsh.svg" width="203" height="30" alt="mcp · node · benchmarks" />
 
 <br/>
 
-**`0x03`** &nbsp; **[observe](https://github.com/GunjanPatel359/observe)** &nbsp; [![observe](https://img.shields.io/badge/go%20install-observe-7C3AED?style=flat&labelColor=0D0A14)](https://github.com/GunjanPatel359/observe)
+**[observe](https://github.com/GunjanPatel359/observe)**
 
 Logs go in over raw TCP/UDP, land in NATS JetStream, and come out batched in ClickHouse. Built mostly to find out how far Go concurrency goes before it bites back.
 
-<img src="assets/tags-observe.svg" width="265" height="30" alt="go · nats jetstream · clickhouse" />
+<a href="https://github.com/GunjanPatel359/observe"><img src="assets/install-observe.svg" width="148" height="30" alt="go install observe" /></a> &nbsp;<img src="assets/tags-observe.svg" width="265" height="30" alt="go · nats jetstream · clickhouse" />
 
 <br/>
 
