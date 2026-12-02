@@ -21,7 +21,7 @@
 
 Every AI coding session you've ever started, in one list. Claude Code, Codex, OpenCode, Copilot CLI, Qoder, Freebuff. Hit enter and you're back inside it, in the right folder — or hand it to a different agent mid-thought.
 
-<a href="https://www.npmjs.com/package/burrow-g"><img src="assets/install-burrow.svg" width="179" height="30" alt="npm i burrow-g 0.0.3" /></a> &nbsp;<img src="assets/tags-burrow.svg" width="210" height="30" alt="go · bubble tea · sqlite" />
+<a href="https://www.npmjs.com/package/burrow-g"><img src="assets/install-burrow.svg?v=2" width="179" height="30" alt="npm i burrow-g 0.0.3" /></a> &nbsp;<img src="assets/tags-burrow.svg" width="210" height="30" alt="go · bubble tea · sqlite" />
 
 <br/>
 
@@ -29,7 +29,7 @@ Every AI coding session you've ever started, in one list. Claude Code, Codex, Op
 
 MCP tools cost you tokens before you call a single one — every schema sits in the prompt all day. This sends a tiny index instead, and fetches the real schema only when the model actually reaches for it.
 
-<a href="https://www.npmjs.com/package/dsh-tool-index"><img src="assets/install-dsh.svg" width="220" height="30" alt="npm i dsh-tool-index 0.1.0" /></a> &nbsp;<img src="assets/tags-dsh.svg" width="203" height="30" alt="mcp · node · benchmarks" />
+<a href="https://www.npmjs.com/package/dsh-tool-index"><img src="assets/install-dsh.svg?v=2" width="220" height="30" alt="npm i dsh-tool-index 0.1.0" /></a> &nbsp;<img src="assets/tags-dsh.svg" width="203" height="30" alt="mcp · node · benchmarks" />
 
 <br/>
 
